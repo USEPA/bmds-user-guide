@@ -8,7 +8,7 @@ In the dose-response context, the dose term (*e.g.*, mg of chemical per kg body 
 
 ### Benchmark Dose Approach to Dose-Response Modeling
 
-EPA's preferred approach for dose-response modeling is [Benchmark Dose modeling](https://www.epa.gov/risk/benchmark-dose-technical-guidance).
+[Benchmark Dose modeling](https://www.epa.gov/risk/benchmark-dose-technical-guidance) is widely used for quantifying dose-response relationships in human health risk assessments.
 
 ```{figure} _static/img/hill_dose_response.png
 :alt: Sample graph showing the predetermined BMR, and its intersection with the BMDL, BMD, and BMDU
