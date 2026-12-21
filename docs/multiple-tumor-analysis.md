@@ -31,12 +31,12 @@ individual tumors need not have the same multistage degree.
 
 In accordance with EPA cancer guidelines ([U.S. EPA, 2005](https://hero.epa.gov/hero/index.cfm?action=search.view&reference_id=6324329)), a Multiple Tumor Analysis will always run the restricted form of the Multistage model.
 
-Users can choose to have BMDS auto-select the appropriate multistage degree of the Multistage model for each tumor dataset. The option is available from the **Degree** picklist on the Settings tab ({numref}`f120`).
+Users can choose to have BMDS auto-select the appropriate multistage degree of the Multistage model for each tumor dataset. The option is available from the **Degree** picklist on the Settings tab ({numref}`f123`).
 
 ```{figure} _static/img/mst_degree_picklist.png
 :alt: Degree column picklist values displayed, with "auto" selected
 :scale: 100%
-:name: f120
+:name: f123
 
 The Degree picklist with the auto-select option highlighted.
 ```
@@ -120,7 +120,7 @@ Choose whether BMDS auto-selects the appropriate multistage degree or whether it
 ```{figure} _static/img/mst_option_table.png
 :alt: Dataset options table for multitumor data, with Degree column picklist values displayed
 :scale: 75%
-:name: f121
+:name: f124
 
 Dataset options for multitumor data.
 ```
@@ -143,12 +143,12 @@ BMDS will recommend a model degree based on the decision logic and settings foun
 
    * If a user specifies a degree for a given model, that degree will be used regardless of model fit.
 
-  * If the results do not meet the **Test Threshold** value set in the **Ratio of BMD/BMDL (Caution)** setting on the Logic tab ({numref}`f122`), BMDS displays a pop-up message to the user that *BMD/BMDL ratio \>\[value\]; consider consulting a statistician*. However, the model is not removed from the results.
+  * If the results do not meet the **Test Threshold** value set in the **Ratio of BMD/BMDL (Caution)** setting on the Logic tab ({numref}`f125`), BMDS displays a pop-up message to the user that *BMD/BMDL ratio \>\[value\]; consider consulting a statistician*. However, the model is not removed from the results.
 
 ```{figure} _static/img/mst_logic.png
 :alt: The Logic setting for \"Ratio of BMD/BMDL (caution)\" showing a threshold value of 3.
 :scale: 80%
-:name: f122
+:name: f125
 
 BMDS Online will display an error message if the result does not meet the threshold value specified in this Dichotomous Logic tab setting.
 ```
@@ -170,12 +170,12 @@ To access the Poly K adjustment tool:
 ```{figure} _static/img/poly3_button.png
 :alt: Arrow pointing to Poly K Adjustment link
 :scale: 75%
-:name: f123
+:name: f126
 
 With Multistage Cancer/Multitumor as the model type, BMDS Online displays a Poly K Adjustment link under the data table.
 ```
 
-Selecting the link displays the Poly K Adjustment page ({numref}`f124`), where the user can enter their data and specify settings. Users can copy and paste data from a CSV file or an Excel sheet into the Dataset text box.
+Selecting the link displays the Poly K Adjustment page ({numref}`f127`), where the user can enter their data and specify settings. Users can copy and paste data from a CSV file or an Excel sheet into the Dataset text box.
 
 Under the Dataset table:
 
@@ -194,7 +194,7 @@ The dataset used for poly-k adjustment should have the following columns in this
 ```{figure} _static/img/poly3_data_entry.png
 :alt: Poly K Adjustment page
 :scale: 70%
-:name: f124
+:name: f127
 
 The Poly K Adjustment page, with an example dataset.
 ```
@@ -217,7 +217,7 @@ The inputs for the Poly K tool are:
 
    * **Tumor status:**: numeric value indicating if animal did not have tumor (0) or did have tumor (1)
 
-Select the **Execute** button to run the analysis. BMDS Online extends the Poly K Adjustment page with the following outputs ({numref}`f125`):
+Select the **Execute** button to run the analysis. BMDS Online extends the Poly K Adjustment page with the following outputs ({numref}`f128`):
 
 -   A summary table of the original and adjusted data
 
@@ -232,7 +232,7 @@ The **Copy Data for BMDS Modeling** link copies the summary table data to the cl
 ```{figure} _static/img/poly3_results.png
 :alt: Result window following Poly K adjustment operation
 :scale: 85%
-:name: f125
+:name: f128
 
 Result of running a Poly K adjustment, with plot of tumor incidence over study duration
 ```
@@ -338,7 +338,7 @@ The Modeling Summary table for the restricted Multistage model includes an estim
 ```{figure} _static/img/mst_BMD_summary_table.png
 :alt: Modeling Summary table containing Slope Factor row
 :scale: 75%
-:name: f126
+:name: f129
 
 Slope Factor (fourth row in table) appears only on restricted Multistage model results for multistage/multitumor endpoints.
 ```
@@ -348,7 +348,7 @@ The Multistage model plot also includes a dashed line representing this linear s
 ```{figure} _static/img/mst_plot_CSF.png
 :alt: Graph with dashed line dhowing linear slope
 :scale: 80%
-:name: f127
+:name: f130
 
 The dashed line for the Multistage model plot representing cancer slope factor.
 ```

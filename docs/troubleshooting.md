@@ -6,7 +6,7 @@ Occasionally, when modeling dichotomous data with a shallow dose-response and a 
   
 ```{figure} _static/img/gam_fail_dataset.png
 :alt: Example of a shallow dose response relationship
-:name: f128
+:name: f131
 
 Example of a shallow dose-response relationship.
 ```
@@ -18,7 +18,7 @@ In this example, BMDS returns results and automatically recommends the Hill mode
 
 ```{figure} _static/img/gam_fail_table_no_gamma.png
 :alt: Example of dichotomous modeling results when the Gamma model is excluded
-:name: f129
+:name: f132
 
 Modeling results when Gamma model is excluded
 ```
@@ -27,7 +27,7 @@ Modeling results when Gamma model is excluded
 
 ```{figure} _static/img/gam_fail_bmr_0.05000001.png
 :alt: Example of dichotomous modeling when Gamma model is included and a BMR = 0.0500001 is used
-:name: f130
+:name: f133
 
 Modeling results when Gamma model is included and BMR = 0.05000001 is used
 ```

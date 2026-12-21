@@ -15,7 +15,7 @@ BMDS offers the traditional MLE dichotomous response models available in previou
 ```{figure} _static/img/MLE_dichot_model_table.png
 :alt: Dichotomous model table with default models selected
 :scale: 85%
-:name: f94
+:name: f97
 
 Default dichotomous model selection.
 ```
@@ -33,7 +33,7 @@ The default value for number degrees to run will be the lesser of $N‑1$ or 3, 
 ```{figure} _static/img/max_multistage_degree.png
 :alt: Maximum Multistage Degree picklist selections displayed, with degree 3 highlighted
 :scale: 100%
-:name: f95
+:name: f98
 
 Maximum Multistage Degrees for dichotomous datasets.
 ```
@@ -53,7 +53,7 @@ Select the blue Plus button in the table header to define a new Option Set confi
 ```{figure} _static/img/MLE_dichot_option_sets.png
 :alt: Dichotomous model options with Risk Type picklist values displayed
 :scale: 80%
-:name: f96
+:name: f99
 
 Dichotomous Model options
 ```
@@ -84,14 +84,14 @@ The response associated with the BMR that is displayed in the graphical model ou
 
 This is because to obtain the actual response value one must solve for $P(d)$ in the equation for added or extra risk discussed above.
 
-The horizontal bar depicting the response level used to derive the BMD ({numref}`f97`) that is displayed in the graphical model output will only be the same as the user-defined BMR (*e.g.*, 10% Extra Risk) when the response at background, P(0), equals zero.
+The horizontal bar depicting the response level used to derive the BMD ({numref}`f100`) that is displayed in the graphical model output will only be the same as the user-defined BMR (*e.g.*, 10% Extra Risk) when the response at background, P(0), equals zero.
 
 When P(0) does not equal zero, the true response level can be calculated using the Extra Risk equation described in [**Risk Type**](#risk-type).
 
 ```{figure} _static/img/individual_model_plot.png
 :alt: Close-up of horizontal bar of results plot, centered on a BMR of 0.1
 :scale: 80%
-:name: f97
+:name: f100
 
 Results plot, with horizontal bar centered on the y-axis at the modeled BMR.
 ```
@@ -111,7 +111,7 @@ For example, if the user sets the confidence level to 0.95 (the default), then t
 ```{figure} _static/img/MLE_dichot_gof_table.png
 :alt: Goodness of Fit table
 :scale: 80%
-:name: f98
+:name: f101
 
 Goodness of Fit table for MLE Dichotomous.
 ```
@@ -135,7 +135,7 @@ The fit of the model to the data may be called into question if the scaled resid
 ```{figure} _static/img/MLE_dichot_dev_table.png
 :alt: Analysis of Deviance table
 :scale: 75%
-:name: f99
+:name: f102
 
 Analysis of Deviance table for MLE Dichotomous.
 ```
@@ -193,12 +193,12 @@ The graphical output (*i.e.*, plot) is a visual depiction of the results of the 
 ```{figure} _static/img/dichot_mle_plot.png
 :alt: Graph displaying error bars on the data points
 :scale: 80%
-:name: f100
+:name: f103
 
 Dichotomous endpoint plot with error bars on the data points.
 ```
 
-The error bars shown on the plots of dichotomous data ({numref}`f100`) are derived using a modification of the Wilson interval (based on the score statistic) but with a continuity correction method ([Fleiss et al., 2003](https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/4829616)). The calculation finds the proportion, $p_{i}$, such that
+The error bars shown on the plots of dichotomous data ({numref}`f101`) are derived using a modification of the Wilson interval (based on the score statistic) but with a continuity correction method ([Fleiss et al., 2003](https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/4829616)). The calculation finds the proportion, $p_{i}$, such that
 
 $$\frac{\left| p - p_{i} \right| - \frac{1}{2n}}{\sqrt{\frac{p_{i} \times (1 - p_{i})}{n}}} = z$$
 
@@ -636,7 +636,7 @@ To access the Rao-Scott transformation:
 ```{figure} _static/img/RS_button.png
 :alt: screenshot showing Rao-Scott transformation button under data table for Dichotomous data
 :scale: 30%
-:name: f101
+:name: f104
 
 With Dichotomous as the model type, BMDS Online displays a Rao-Scott transformation link under the data table.
 ```
@@ -660,7 +660,7 @@ Additionally, users will need to select the species that corresponds to their do
 ```{figure} _static/img/RS_data_entry_v2.png
 :alt: the Rao-Scott transformation page
 :scale: 65%
-:name: f102
+:name: f105
 
 The Rao-Scott transformation page, with an example dataset loaded
 ```
@@ -674,7 +674,7 @@ Select the **Execute** button to run the analysis.  BMDS Online extends the Rao-
 ```{figure} _static/img/RS_results_v2.png
 :alt: Result window following Rao-Scott transformation operation
 :scale: 65%
-:name: f103
+:name: f106
 
 Result of running a Rao-Scott transformation, with summary table of results and plots of adjusted vs original values
 ```
@@ -686,7 +686,7 @@ From the Actions drop down menu, users can download the Rao-Scott adjusted data 
 ```{figure} _static/img/RS_report_v2.png
 :alt: Contents of downloaded Rao-Scott transformation Word report
 :scale: 90%
-:name: f104
+:name: f107
 
 Rao-Scott transformation Word report, with summary table of results, plots of original vs adjusted values, and Rao-Scott transformation regression parameter values
 ```
@@ -780,7 +780,7 @@ To run the Cochran-Armitage test, users can click the **Cochran-Armitage Test** 
 ```{figure} _static/img/cochran_armitage_button_results.png
 :alt: Dichotomous Data tab displaying the results of the Cochran-Armitage trend test
 :scale: 75%
-:name: f105
+:name: f108
 
 Results for the Cochran-Armitage trend test display under the plot on the dichotomous Data tab
 ```

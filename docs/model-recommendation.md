@@ -16,7 +16,7 @@ All models start as Viable before the logic tests are applied. If a modeling res
 
 For the criteria listed in [**Warnings**](#warnings), failure of the criteria only results in a warning.
 
-Models that meet the appropriate logic criteria are considered [**Viable**](#viable); from the viable models, the recommended model is chosen. If the range of BMDL estimates from all Viable models is less than a user-specified "Maximum BMDL range deemed sufficiently close" (set to 3-fold by default), the viable model with the lowest BMDL is chosen. Otherwise, the viable model with the lowest AIC is chosen.
+Models that meet the appropriate logic criteria are considered [**Viable**](#viable-bin); from the viable models, the recommended model is chosen. If the range of BMDL estimates from all Viable models is less than a user-specified "Maximum BMDL range deemed sufficiently close" (set to 3-fold by default), the viable model with the lowest BMDL is chosen. Otherwise, the viable model with the lowest AIC is chosen.
 
 ## How BMDS Recommends a Model
 
@@ -123,7 +123,7 @@ Logic settings are saved with the Settings and Results of a run; loading a previ
 ```{figure} _static/img/decision_logic_settings.png
 :alt: BMDS Online Decision Logic table
 :scale: 50%
-:name: f64
+:name: f67
 
 Decision Logic settings.
 ```
@@ -144,7 +144,7 @@ The BMDS Decision Logic settings are:
 ```{figure} _static/img/logic_table_picklist.png
 :alt: Model Recommendation and Bin Placement Logic table with picklist displayed for alternative bin placement
 :scale: 60%
-:name: f65
+:name: f68
 
 Users can change the bin placement logic for a test.
 ```

@@ -18,12 +18,12 @@ The **Output** tab displays several tables of results and calculations depending
 
 -   Bayesian Model Averaging Results table and graph.
 
-The following wireframe diagrams ({numref}`f47`-{numref}`f50` provide a simple overview of the tables and plots shown on the Output tab for each endpoint type.
+The following wireframe diagrams ({numref}`f50`-{numref}`f53` provide a simple overview of the tables and plots shown on the Output tab for each endpoint type.
 
 ```{figure} _static/img/cont_output_layout.png
 :alt: Simplified and labeled layout of continuous results output page
 :scale: 25%
-:name: f47
+:name: f50
 
 Continuous Results Output tab layout.
 ```
@@ -31,7 +31,7 @@ Continuous Results Output tab layout.
 ```{figure} _static/img/dichot_output_layout.png
 :alt: Simplified and labeled layout of dichotomous results output page
 :scale: 25%
-:name: f48
+:name: f51
 
 Dichotomous Results Output tab layout.
 ```
@@ -39,7 +39,7 @@ Dichotomous Results Output tab layout.
 ```{figure} _static/img/nest_dichot_output_layout.png
 :alt: Simplified and labeled layout of nested dichotomous results output page
 :scale: 25%
-:name: f49
+:name: f52
 
 Nested Dichotomous Results Output tab layout.
 ```
@@ -47,18 +47,18 @@ Nested Dichotomous Results Output tab layout.
 ```{figure} _static/img/multitumor_output_layout.png
 :alt: Simplified and labeled layout of multistage multitumor results output page
 :scale: 25%
-:name: f50
+:name: f53
 
 Multistage Multitumor Results Output tab layout.
 ```
 ## Individual Model Results
 
-From the **Output** tab's Maximum Likelihood Approach Model Results table, select any model link {numref}`f51` to display a popup window thoroughly detailing that model's stats results {numref}`f52`.
+From the **Output** tab's Maximum Likelihood Approach Model Results table, select any model link {numref}`f54` to display a popup window thoroughly detailing that model's stats results {numref}`f55`.
 
 ```{figure} _static/img/model_in_summary_table.png
 :alt: Callout box drawn around model name in summary results table
 :scale: 100%
-:name: f51
+:name: f54
 
 Select a model name in the results table ...
 ```
@@ -66,19 +66,19 @@ Select a model name in the results table ...
 ```{figure} _static/img/individual_model_results_window.png
 :alt: Pop-up window with model results overlaying the Output tab.
 :scale: 60%
-:name: f52
+:name: f55
 
 ... to display a window showing all results for that model.
 ```
 
 ### Individual Model Result Window Layouts
 
-The individual model results window layout differs based on the type of endpoint: continuous, dichotomous, and nested dichotomous. The following wireframe diagrams ({numref}`f53`-{numref}`f56`) illustrate the results displayed by BMDS for each model type.
+The individual model results window layout differs based on the type of endpoint: continuous, dichotomous, and nested dichotomous. The following wireframe diagrams ({numref}`f56`-{numref}`f61`) illustrate the results displayed by BMDS for each model type.
 
 ```{figure} _static/img/results_layout_MLE_C.png
 :alt: Simplified and labelled diagram of continuous model result window layout - MLE
 :scale: 25%
-:name: f53
+:name: f56
 
 Continuous model result window layout - MLE.
 ```
@@ -86,7 +86,7 @@ Continuous model result window layout - MLE.
 ```{figure} _static/img/results_layout_LOUD_C.png
 :alt: Simplified and labelled diagram of continuous model result window layout - LOUD
 :scale: 25%
-:name: f54
+:name: f57
 
 Continuous model result window layout - LOUD Model Averaging.
 ```
@@ -94,7 +94,7 @@ Continuous model result window layout - LOUD Model Averaging.
 ```{figure} _static/img/results_layout_MLE_ToxicR_D.png
 :alt: Simplified and labelled diagram of individual dichotomous model result window layout - MLE and ToxicR
 :scale: 25%
-:name: f55
+:name: f58
 
 Dichotomous model result window layout - MLE and ToxicR Model Averaging.
 ```
@@ -102,7 +102,7 @@ Dichotomous model result window layout - MLE and ToxicR Model Averaging.
 ```{figure} _static/img/results_layout_LOUD_D.png
 :alt: Simplified and labelled diagram of individual dichotomous model result window layout - LOUD
 :scale: 25%
-:name: f56
+:name: f59
 
 Dichotomous model result window layout - LOUD Model Averaging.
 ```
@@ -110,7 +110,7 @@ Dichotomous model result window layout - LOUD Model Averaging.
 ```{figure} _static/img/results_layout_MLE_NstD.png
 :alt: Simplified and labelled diagram of nested dichotomous model result window layout
 :scale: 25%
-:name: f57
+:name: f60
 
 Nested Dichotomous model results window layout - MLE.
 ```
@@ -118,7 +118,7 @@ Nested Dichotomous model results window layout - MLE.
 ```{figure} _static/img/results_layout_MLE_MTumor.png
 :alt: Simplified and labelled diagram of multistage multitumor model result window layout
 :scale: 25%
-:name: f58
+:name: f61
 
 Multistage Multitumor model results window layout - MLE.
 ```
@@ -130,7 +130,7 @@ A model result window's **Modeling Summary** table for the Model-Option set cont
 ```{figure} _static/img/BMD_summary_table_MLE.png
 :alt: Model Summary table from result output
 :scale: 100%
-:name: f59
+:name: f62
 
 Example Modeling Summary table for a MLE continuous model.
 ```
@@ -138,7 +138,7 @@ Example Modeling Summary table for a MLE continuous model.
 ```{figure} _static/img/BMD_summary_table_LOUD.png
 :alt: Model Summary table from result output
 :scale: 100%
-:name: f60
+:name: f63
 
 Example Modeling Summary table for a LOUD continuous model.
 ```
@@ -190,7 +190,7 @@ For LOUD continuous and dichotomous models, the p-value is calculated based on c
 ```{figure} _static/img/model_parameters_table_MLE.png
 :alt: Popup help panel text displayed for Exponential 3 model
 :scale: 75%
-:name: f61
+:name: f64
 
 Model Parameters table for MLE Exponential 3 model, with popup description of bounded variable.
 ```
@@ -211,7 +211,7 @@ Benchmark Dose table will match the BMD value listed for 0.95 in the CDF table. 
 ```{figure} _static/img/BMD_CDF_plot.png
 :alt: CDF table with accompanying graph
 :scale: 65%
-:name: f62
+:name: f65
 
 CDF table and graph.
 ```
@@ -227,7 +227,7 @@ Graphical outputs (plots) are displayed on both the Output tab and on the indivi
 ```{figure} _static/img/individual_model_plot.png
 :alt: Results plot for an individual model illustrating various plot components
 :scale: 75%
-:name: f63
+:name: f66
 
 Results plot for the Multistage 2 model.
 ```

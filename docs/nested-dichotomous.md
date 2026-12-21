@@ -32,7 +32,7 @@ The Nested Logistic model is the log-logistic model, modified to include a litte
 ```{figure} _static/img/nst_dichot_model_table.png
 :alt: Nested model selection
 :scale: 90%
-:name: f108
+:name: f111
 
 BMDS nested model selection.
 ```
@@ -53,18 +53,18 @@ The default column headers for nested dichotomous data are *Dose*, *Litter Size*
 There ***must*** be data in the LSC column even if the modeling options do not call for the use of LSC.
 :::
 
-{numref}`f109` is a screenshot of a nested dataset in Excel that is formatted
+{numref}`f112` is a screenshot of a nested dataset in Excel that is formatted
 for use in BMDS.
 
 ```{figure} _static/img/nst_dichot_input_dataset.png
 :alt: Example of how a nested dichotomous dataset should be formatted for analysis
 :scale: 85%
-:name: f109
+:name: f112
 
 Nested dataset formatted correctly for BMDS analysis.
 ```
 
-As {numref}`f109` shows, each litter is on a separate row, showing the dose it received, its sample size (*Litter Size*), the number of responders (*Incidence*), and the value of a covariate (*Litter Specific Covariate*).
+As {numref}`f112` shows, each litter is on a separate row, showing the dose it received, its sample size (*Litter Size*), the number of responders (*Incidence*), and the value of a covariate (*Litter Specific Covariate*).
 
 ## Option Set
 
@@ -73,7 +73,7 @@ On the BMDS Online Settings tab, the user can define multiple Option Sets to app
 ```{figure} _static/img/nst_dichot_option_sets.png
 :alt: Options table selections for nested model
 :scale: 80%
-:name: f110
+:name: f113
 
 Nested Model options.
 ```
@@ -110,7 +110,7 @@ When P(0) does not equal zero, the true response level can be calculated using t
 ```{figure} _static/img/nst_dichot_model_graph.png
 :alt: Close-up of horizontal bar of results plot, centered on a BMR of 0.05
 :scale: 90%
-:name: f111
+:name: f114
 
 Results plot, with horizontal bar centered on the y-axis at the modeled BMR.
 ```
@@ -126,7 +126,7 @@ The value for confidence level must be between 0 and 1 (not inclusive). For a co
 ```{figure} _static/img/nst_dichot_lsc_dropdown.png
 :alt: For the nested dichotomous models, the Litter Specific Covariate option picklist selections are: Overall Mean (default) and Control Group Mean.
 :scale: 100%
-:name: f112
+:name: f115
 
 Litter Specific Covariate options.
 ```
@@ -161,7 +161,7 @@ BMDS automatically runs all forms of the available nested models and displays th
 ```{figure} _static/img/nst_dichot_model_combinations.png
 :alt: Eight rows of nested logistic and NCTR models result types
 :scale: 100%
-:name: f113
+:name: f116
 
 Nested model results as listed on the Output tab.
 ```
@@ -187,14 +187,14 @@ The intralitter correlation (again referencing the litter as a common experiment
 
 ### Bootstrap Results Table
 
-The nested models use a bootstrap approach for evaluating the fit of the model to the data under consideration. That approach takes the model with its MLE parameter values and simulates datasets matching the design (doses, sample sizes, etc.) being modeled. For each simulated dataset, the scaled residuals are computed and summed to yield a Chi-square test statistic. The distribution of that test statistic over the iterations is compared to the Chi-square test statistic from the observed data. If the model fits the data well, the observed Chi-square should not be in the upper tail of the Chi-square statistic values from the simulations. (For more on the Chi-square calculation, see [**Goodness-of-fit Information - Litter Data**](#goodness-of-fit-information-litter-data).)
+The nested models use a bootstrap approach for evaluating the fit of the model to the data under consideration. That approach takes the model with its MLE parameter values and simulates datasets matching the design (doses, sample sizes, etc.) being modeled. For each simulated dataset, the scaled residuals are computed and summed to yield a Chi-square test statistic. The distribution of that test statistic over the iterations is compared to the Chi-square test statistic from the observed data. If the model fits the data well, the observed Chi-square should not be in the upper tail of the Chi-square statistic values from the simulations. (For more on the Chi-square calculation, see [**Goodness-of-fit Information for Litter Data**](#goodness-of-fit-information-for-litter-data).)
 
 The **Bootstrap Results** table summarizes the result of that test for goodness of fit. It reiterates the user-input number of iterations and displays the seed number used to generate the simulations (which may have been chosen randomly by BMDS). The log-likelihood and the Observed Chi-square test statistic pertain to the observed data. The combined P-value can be used to infer whether the fit is adequate. Small p-values (*e.g.*, less than 0.05 or 0.10) would indicate poor fit.
 
 ```{figure} _static/img/nst_dichot_bootstrap_summary.png
 :alt: Bootstrap Results table
 :scale: 100%
-:name: f114
+:name: f117
 
 Bootstrap Results table.
 ```
@@ -210,19 +210,19 @@ Further details include middle and high-end percentiles for the Chi-square test 
 ```{figure} _static/img/nst_dichot_bootstrap_runs.png
 :alt: Bootstrap Runs table
 :scale: 100%
-:name: f115
+:name: f118
 
 Bootstrap Runs table.
 ```
 
 ### Scaled Residuals Table
 
-In simple dichotomous modeling, there is a single scaled residual for each dose group. For nested designs, the probabilities of response and therefore the scaled residuals will vary across experimental units (*i.e.*, litters). That variation is shown in the Litter Data table ({numref}`f117`) and summarized in the Scaled Residuals table ({numref}`f116`). The summary is an attempt to capture a general impression of the closeness of the observed response rates to those predicted by the model. As is typical, scaled residual values greater than 2 in absolute value may affect the user's assessment of fit.
+In simple dichotomous modeling, there is a single scaled residual for each dose group. For nested designs, the probabilities of response and therefore the scaled residuals will vary across experimental units (*i.e.*, litters). That variation is shown in the Litter Data table ({numref}`f120`) and summarized in the Scaled Residuals table ({numref}`f119`). The summary is an attempt to capture a general impression of the closeness of the observed response rates to those predicted by the model. As is typical, scaled residual values greater than 2 in absolute value may affect the user's assessment of fit.
 
 ```{figure} _static/img/nst_dichot_scaled_residuals.png
 :alt: Scaled Residuals Table
 :scale: 100%
-:name: f116
+:name: f119
 
 Summarized Scaled Residuals.
 ```
@@ -237,7 +237,7 @@ The **Litter Data** table shows the model-predicted probability of response and 
 ```{figure} _static/img/nst_dichot_litter_data_table.png
 :alt: Seventeen rows of the Little Data table showing columns for Dose, Litter Specific Covariance, Estimated robability, Litter Size, Expected, Observed, and Scaled Residual
 :scale: 80%
-:name: f117
+:name: f120
 
 Partial capture of the Litter Data table.
 ```
@@ -438,7 +438,7 @@ Some cases arise where models with intralitter correlation (ILC) estimated give 
 ```{figure} _static/img/nst_dichot_model_graph_comparison.png
 :alt: Comparison of two nested logistic plots that are very similar by have very different p-values, indicating poorer fit.
 :scale: 50%
-:name: f118
+:name: f121
 
 Comparison of nested logistic models with or without ILC
 ```
@@ -448,7 +448,7 @@ An additional nested plot is available by clicking the **View Additional Plots**
 ```{figure} _static/img/nst_dichot_additional_plot.png
 :alt: Visual of the additional nested dichotomous plot that graphs observed vs predicted number of responding fetuses per dose group per model form.
 :scale: 80%
-:name: f119
+:name: f122
 
 Additional nested dichotomous plot
 ```

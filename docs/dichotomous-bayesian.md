@@ -59,7 +59,7 @@ In BMDS, the set of Bayesian dichotomous models used in LOUD model averaging is 
 ```{figure} _static/img/LOUD_dichot_models.png
 :alt: Window showing the dichotomous models available for LOUD Bayesian model averaging
 :scale: 80%
-:name: f106
+:name: f109
 
 Dichotomous models available for LOUD Bayesian model averaging
 ```
@@ -748,7 +748,7 @@ For BMDS, all LPP and corresponding posterior model probabilities are computed u
 ```{figure} _static/img/ToxicR_bayesian_plot.png
 :alt: Multiple model result curves plotted on single graph, with legend
 :scale: 75%
-:name: f107
+:name: f110
 
 Sample ToxicR Bayesian dichotomous results plot.
 ```

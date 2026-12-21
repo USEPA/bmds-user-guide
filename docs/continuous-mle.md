@@ -27,7 +27,7 @@ All the traditional maximum-likelihood estimation (MLE) models and options that 
 ```{figure} _static/img/cont_models_table_MLE.png
 :alt: Checkboxes ticked for default continuous models
 :scale: 85%
-:name: f66
+:name: f69
 
 Default selection of continuous MLE models on BMDS Online's Settings tab.
 ```
@@ -54,7 +54,7 @@ For individual continuous response data, the default column headers are *Dose* a
 ```{figure} _static/img/summary_indiv_cont_data.png
 :alt: Stacked screenshots of tables showing summarized data (top) and individual data (bottom)
 :scale: 100%
-:name: f67
+:name: f70
 
 Default column headers for summarized data (top) and individual data (bottom)
 ```
@@ -66,7 +66,7 @@ Datasets for an analysis can be a mix of individual and summarized data. Select 
 ```{figure} _static/img/cont_model_specifications.png
 :alt: Dataset specification settings with checkboxes selected
 :scale: 85%
-:name: f68
+:name: f71
 
 Dataset specification settings, with Enabled checkboxes selected.
 ```
@@ -76,7 +76,7 @@ Dataset specification settings, with Enabled checkboxes selected.
 ```{figure} _static/img/max_poly_degree.png
 :alt: Maximum polynomial degree column with picklist displayed
 :scale: 90%
-:name: f69
+:name: f72
 
 Maximum polynomial degree selections.
 ```
@@ -100,7 +100,7 @@ Choices for the **Adverse Direction** option are Automatic (default), Up, or Dow
 ```{figure} _static/img/adverse_direction_picklist.png
 :alt: Adverse Direction column with picklist of values displayed
 :scale: 100%
-:name: f70
+:name: f73
 
 Adverse Direction picklist for the selected dataset.
 ```
@@ -121,7 +121,7 @@ Select the blue Plus button to add a new Option Set row. Select the red Trashcan
 ```{figure} _static/img/cont_option_set.png
 :alt: BMR Type column with picklist of values displayed
 :scale: 75%
-:name: f71
+:name: f74
 
 Continuous Model Option Set row.
 ```
@@ -136,7 +136,7 @@ The following options are related to the definition of the BMD and its bounds:
 ```{figure} _static/img/cont_bmr_options.png
 :alt: BMR Type column with picklist of values displayed
 :scale: 100%
-:name: f72
+:name: f75
 
 BMR Type picklist selections.
 ```
@@ -230,12 +230,12 @@ where $X_{0}$ is a response value and $Pr(X<X_{0}|d)$ is the probability that th
 
 ### Distribution and Variance
 
-With respect to the distribution, one needs to consider the type of distribution and the nature of the variability around the center of the distribution. The options available to the user relate the choices displayed in {numref}`f73`.
+With respect to the distribution, one needs to consider the type of distribution and the nature of the variability around the center of the distribution. The options available to the user relate the choices displayed in {numref}`f76`.
 
 ```{figure} _static/img/variance_dist_picklist.png
 :alt: Picklist menu selections for Distribution+Variance, with Normal+Constant highlighted
 :scale: 100%
-:name: f73
+:name: f76
 
 Distribution and Variance picklist selections.
 ```
@@ -316,7 +316,7 @@ Therefore, in most cases, the user should use non-transformed values and select 
 
 The **Goodness of Fit** table displays the model predictions relative to the observed (or calculated) data that were used as input, one row for each dose group. Generally, one desires to have the model predictions match the input data as well as possible.
 
-Note that in the Goodness of Fit tables shown in {numref}`f74` and {numref}`f75`:
+Note that in the Goodness of Fit tables shown in {numref}`f77` and {numref}`f78`:
 
 -   Sample Mean = the sample mean for both Normally and Lognormally distributed data.
 
@@ -343,7 +343,7 @@ log-scale standard deviation, estimated if need be for summarized response data 
 ```{figure} _static/img/cont_gof_table_normal.png
 :alt: Sample Goodness of fit with column headers
 :scale: 70%
-:name: f74
+:name: f77
 
 Goodness of Fit table headings, with Normal assumption.
 ```
@@ -351,7 +351,7 @@ Goodness of Fit table headings, with Normal assumption.
 ```{figure} _static/img/cont_gof_table_lognormal.png
 :alt: Sample Goodness of fit table with different column headers
 :scale: 70%
-:name: f75
+:name: f78
 
 Goodness of Fit table headings, with Lognormal assumption. Note the column header similarities/differences between the two tables.
 ```
@@ -369,7 +369,7 @@ BMDS uses likelihood theory to estimate model parameters and ultimately to make 
 ```{figure} _static/img/cont_likelihood_table.png
 :alt: Likelihoods of interest table
 :scale: 75%
-:name: f76
+:name: f79
 
 Likelihoods of Interest table.
 ```
@@ -433,7 +433,7 @@ The **Tests of Mean and Variance Fits** table show the results of four tests bas
 ```{figure} _static/img/cont_variance_fit_table.png
 :alt: Test of Mean and Variance Fits table table
 :scale: 75%
-:name: f77
+:name: f80
 
 Test of Means and Variance Fits table.
 ```
@@ -491,7 +491,7 @@ The graphical output, *i.e.*, plot, is a visual depiction of the results of the 
 ```{figure} _static/img/cont_mle_plot.png
 :alt: Graph showing results plot
 :scale: 70%
-:name: f78
+:name: f81
 
 Maximum likelihood approach results plot for continuous data.
 ```
@@ -848,7 +848,7 @@ To run the Jonckheere-Terpstra trend test, click the link on the Data Tab:
 ```{figure} _static/img/JT_trend_link_datatab.png
 :alt: Arrow pointed to Jonckheere-Terpstra trend test link on Data tab
 :scale: 35%
-:name: f79
+:name: f82
 
 Jonckheere-Terpstra trend test link.
 ```
@@ -857,7 +857,7 @@ This will open a new browser tab where users can parameterize the Jonckheere-Ter
 ```{figure} _static/img/JT_trend_test_window.png
 :alt: Jonckheere-Terpstra trend test window showing options for running the test
 :scale: 60%
-:name: f80
+:name: f83
 
 Jonckheere-Terpstra trend test link.
 ```
@@ -866,7 +866,7 @@ Clicking the **Execute** button will run the test and display the results in a t
 ```{figure} _static/img/JT_trend_test_results.png
 :alt: Jonckheere-Terpstra trend test window showing test results
 :scale: 60%
-:name: f81
+:name: f84
 
 Jonckheere-Terpstra trend test link.
 ```
@@ -875,7 +875,7 @@ Users can either click the **Copy results to clipboard** link to copy the result
 ```{figure} _static/img/JT_trend_test_results_actions.png
 :alt: Jonckheere-Terpstra trend test window showing options for saving results
 :scale: 60%
-:name: f82
+:name: f85
 
 Jonckheere-Terpstra trend test link.
 ```

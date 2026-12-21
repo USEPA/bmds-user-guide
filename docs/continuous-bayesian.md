@@ -91,7 +91,7 @@ BMDS Online (version 26.1) contains a total of nine Bayesian models for continuo
 ```{figure} _static/img/cont_models_table_LOUD_BMDS.png
 :alt: BMDS Online model table showing the default BMDS models available for continuous LOUD model averaging
 :scale: 60%
-:name: f83
+:name: f86
 
 BMDS models available for LOUD Bayesian model averaging
 ```
@@ -101,7 +101,7 @@ In addition to the existing BMDS continuous models, dose-response models from RI
 ```{figure} _static/img/cont_models_table_LOUD_extended.png
 :alt: BMDS Online model table showing the extended models available for continuous LOUD model averaging
 :scale: 60%
-:name: f84
+:name: f87
 
 Extended models available for LOUD Bayesian model averaging
 ```
@@ -111,12 +111,12 @@ Note that, with respect to the BMDS Hill model, the term "additive" connotes tha
 
 Additionally, the Bayesian model averaging performed by BMDS considers not only uncertainty across models, but also uncertainty across distributional forms of the response variances. So, for every model, all three distributional forms (normal/constant, normal/non-constant, lognormal) can be included in the model average, except for the lognormal assumption for the Power and additive Hill models.  These two models are additive to background and can conceivably estimate negative responses, possibly violating the lognormal distribution assumption.
 
-For example, see {numref}`f85` below, where the Exponential 3 model is included three times, once each for each variance assumption.
+For example, see {numref}`f88` below, where the Exponential 3 model is included three times, once each for each variance assumption.
 
 ```{figure} _static/img/LOUD_cont_model_and_dist.png
 :alt: BMDS Online model table showing the exponential three is included three times in the averaging suite.  
 :scale: 30%
-:name: f85
+:name: f88
 
 LOUD continuous model and distribution combinations
 ```
@@ -411,7 +411,7 @@ For LOUD model averaging, the considerations of parameterizing the modeling anal
 ```{figure} _static/img/LOUD_option_set_limit.png
 :alt: BMDS Online option set table demonstrating the two option set limit.  
 :scale: 90%
-:name: f86
+:name: f89
 
 Only two option sets are allowed if LOUD continuous model averaging is used
 ```
@@ -422,7 +422,7 @@ In addition to the two option set limit, only two datasets are allowed when usin
 ```{figure} _static/img/LOUD_dataset_limit.png
 :alt: BMDS Online data tab demonstrating the two dataset limit.  
 :scale: 80%
-:name: f87
+:name: f90
 
 Only two option sets are allowed if LOUD continuous model averaging is used
 ```
@@ -435,7 +435,7 @@ The structure of the MCMC sampling is customizable in BMDS: the default is 1 cha
 ```{figure} _static/img/LOUD_MCMC_settings.png
 :alt: BMDS Online MCMC settings for LOUD model averaging.  
 :scale: 80%
-:name: f88
+:name: f91
 
 MCMC settings for LOUD continuous model averaging
 ```
@@ -501,7 +501,7 @@ Results for continuous LOUD model averaging are displayed on the Output tab, inc
 ```{figure} _static/img/LOUD_cont_output_tab.png
 :alt: BMDS Online Output tab for LOUD model averaging.  
 :scale: 70%
-:name: f89
+:name: f92
 
 Output tab for continuous LOUD model averaging analysis
 ```
@@ -510,7 +510,7 @@ Clicking on an individual model will display that model's results in a separate 
 ```{figure} _static/img/LOUD_cont_individual_model.png
 :alt: Individual modeling results for a LOUD continuous model averaging analysis.  
 :scale: 80%
-:name: f90
+:name: f93
 
 Modeling results for a single model included in a LOUD model averaging analysis
 ```
@@ -519,7 +519,7 @@ Scrolling down the individual model window will display the model parameters tab
 ```{figure} _static/img/LOUD_cont_individual_model_2.png
 :alt: Additional individual modeling results for a LOUD continuous model averaging analysis.  
 :scale: 80%
-:name: f91
+:name: f94
 
 Additional modeling results for a single model included in a LOUD model averaging analysis
 ```
@@ -539,7 +539,7 @@ Scrolling to the bottom of the individual model window will display the model pa
 ```{figure} _static/img/LOUD_cont_individual_model_3.png
 :alt: Plots for model parameter posterior distributions and associated trace plots for a LOUD continuous model averaging analysis.  
 :scale: 80%
-:name: f92
+:name: f95
 
 Model specific posterior parameter distribution and trace plots
 ```
@@ -553,7 +553,7 @@ Clicking on the Model Average in the LOUD Bayesian Model Results table will disp
 ```{figure} _static/img/LOUD_cont_model_average_results.png
 :alt: Detailed modeling results for LOUD modeling averaging.  
 :scale: 80%
-:name: f93
+:name: f96
 
 Continuous LOUD model averaging results
 ```

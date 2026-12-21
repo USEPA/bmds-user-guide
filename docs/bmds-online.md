@@ -574,7 +574,7 @@ analysis.
 
 ### Actions Menu
 
-```{figure} _static/img/online_action_menu_new.png
+```{figure} _static/img/online_action_menu_fingerprint.png
 :alt: Actions menu options
 :scale: 120%
 :name: f45
@@ -589,6 +589,50 @@ BMDS Online Actions menu options.
 -   **Delete analysis**: Delete the current analysis. If an analysis is deleted, it cannot be restored.
 
 -   **Clone analysis**: Creates a cloned analysis from the current analysis that retains all options and model parameterizations and results. The cloned analysis will identify which analysis it was cloned from in the **Analysis Description** field on the **Settings** tab.
+
+-   **Generate analysis fingerprint**: creates an unique SHA-256 for a saved, successfully completed analysis. 
+
+```{figure} _static/img/analysis_fingerprint.png
+:alt: Display of a created, unique analysis fingerprint in BMDS Online
+:scale: 80%
+:name: f46
+
+Created analysis fingerprint in BMDS Online.
+```
+Analysis fingerprints are automatically displayed in all of the export files when they are created. 
+
+```{figure} _static/img/fingerprint_in_created_files.png
+:alt: Display of a created, unique analysis fingerprints in created results, report, and analysis files.
+:scale: 40%
+:name: f47
+
+Created analysis fingerprint are automatically displayed in results, report, and analysis files.
+```
+This analysis fingerprint can be used to check whether another copy of the analysis (i.e., Excel, Word, or JSON file) represents the same analysis snapshot.
+
+```{figure} _static/img/fingerprint_matching.png
+:alt: Display of pasted analysis fingerprint where the fingerprints match.
+:scale: 80%
+:name: f48
+
+Analysis fingerprints can be compared in the BMDS Online UI.
+```
+
+:::{important}
+The analysis fingerprint is created when the user selects that option in the Actions menu **OR** when the user chooses to download the results (Excel file), report (Word file), or analysis (JSON file).  
+
+Changes to the following modeling inputs will invalidate a created fingerprint:
+
+    * Analysis name, description, or model type
+    * Dataset, data, or dataset metadata
+    * Model or prior selections
+    * Model or dataset options
+    * Recommender, logic, or MCMC settings
+    * Selected model or notes in the output tab
+    * The loaded analysis file
+
+The analysis fingerprint does **NOT** verify that an exported file (Excel results, Word report, or JSON analysis) hasn't been subsequently modified.
+:::
 
 -   **Download results**: Download the analysis as an Excel file. By default, the user-specified **Analysis Name** on the **Settings** tab is used as the Excel filename; the user can change the filename before saving. The Excel file contains all the datasets, their option settings, and their analysis results.
 
@@ -606,7 +650,7 @@ The BMDS Desktop report does not include URLs because the analysis resides on th
 
 ### Microsoft Word Report
 
-Select the **Actions** menu's **Download report** option to display the panel shown in {numref}`f46` where the user can customize what will appear in the report.
+Select the **Actions** menu's **Download report** option to display the panel shown in {numref}`f49` where the user can customize what will appear in the report.
 
 The **Long dataset format** option is recommended for most users. Selecting the options **Include all models** and **Include BMD CDF
 Table** make the report considerably longer.
@@ -614,7 +658,7 @@ Table** make the report considerably longer.
 ```{figure} _static/img/word_report_window.png
 :alt: Download report options panel with first option selected
 :scale: 65%
-:name: f46
+:name: f49
 
 The **Actions** menu's **Download report** option displays items the user can include in the Word report.
 ```
